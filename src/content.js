@@ -43,7 +43,7 @@ export const projects = [
     title: 'Campus Placement Portal & Drive Tracker',
     description: 'Placement portal I am building, where students apply to drives and admins track status.',
     status: 'In progress',
-    tech: ['React 19', 'TypeScript', 'Vite', 'MySQL'],
+    tech: ['React 19', 'TypeScript', 'Vite'],
     screenshot: './placetrack.png',
     live: 'https://campus-placement-portal-teal-seven.vercel.app/',
     github: 'https://github.com/akhil-moger05/campus-placement-portal',
